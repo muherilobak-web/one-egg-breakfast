@@ -1,25 +1,42 @@
 # One Egg, One Legendary Breakfast
 
-[![Bounty](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
-[![Rank](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/muherilobak-web/one-egg-breakfast/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
-[![Reward](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/muherilobak-web/one-egg-breakfast/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
+![Competition](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22.svg)
+![Rank](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/muherilobak-web/one-egg-breakfast/rank.svg)
+![Reward](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/muherilobak-web/one-egg-breakfast/reward.svg)
 
-Entry for [One Egg, One Legendary Breakfast](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22): a breakfast made from a single egg and whatever is already in an ordinary kitchen.
+One egg. Three ways. A whole breakfast.
 
-![One egg, three ways: a whipped-white cloud with a whole glossy yolk sun, a lacy crisped-white tuile, over a crispy potato-onion hash cake, with toast soldiers and grilled tomato](dish.jpg)
+This entry turns a single egg into a complete, legendary breakfast on
+one plate:
 
-## The dish
+- **Egg-white cloud** — the white whipped into a soft, golden-edged
+  cloud, cradling the whole yolk, glossy and unbroken, at its centre.
+- **Crisp egg-white tuile** — the remaining white baked into a lacy,
+  golden crisp that stands tall over the plate.
+- **Potato-onion hash cake** — a crunchy, golden hash-brown cake that
+  carries the cloud, so nothing of the egg is wasted.
 
-One egg, three ways. The white is whipped and baked into a tall golden cloud, soft and airy with a crisped edge. The yolk is kept whole and glossy, sitting like a sun in the middle of the cloud. The remaining white is crisped into a delicate lacy tuile that leans against the cloud like a sail. Underneath sits a crispy potato and onion hash cake, golden and crunchy at the edges, made from two potatoes, half an onion, salt and oil. Two buttered toast soldiers, a blistered grilled tomato half, a drizzle of chilli oil and a scatter of spring onion and herbs finish the plate, with a little steam rising in warm morning light.
+It is served with buttered toast, a char-grilled tomato, a drizzle of
+chilli oil and fresh herbs. A small cup of black coffee waits in the
+background, because a legendary breakfast is never just the plate.
 
-## How it works
+> "One egg. Three ways. A whole breakfast."
 
-`main.py` is a deterministic Python program using only the standard library. It carries the finished photograph inside itself as base64 text, decodes it at run time, and writes it to `output/entry.png` (or the folder named by `MAKEFUN_OUTPUT_DIR` when set). It uses no network, takes no arguments, and creates the output folder if it is missing. The picture is 1024 by 1024 pixels and well under one megabyte.
-
-## Running it
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-Running it twice produces byte-identical output.
+The program copies the finished dish photograph (`dish.jpg`, stored
+next to the program) into the output folder as `entry.png`, byte for
+byte. By default the output folder is `output/`; set the
+`MAKEFUN_OUTPUT_DIR` environment variable to choose another folder:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/path/to/folder python3 main.py
+```
+
+Only the Python standard library is used. No files are ever deleted,
+and no image data is embedded in the program — the photograph stays a
+separate binary file.
